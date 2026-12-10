@@ -1,0 +1,23 @@
+﻿location_id,campus_id,campus_name,location_name,location_type,zone,category,purchase_eating_time_min,is_active,data_source
+LOC001,CAMPUS_A,FTU Campus Chua Lang,Tiệm cơm mì Kofuku,food,Ngo 106 Chua Lang,Rice meals,12,TRUE,SIMULATED
+LOC002,CAMPUS_A,FTU Campus Chua Lang,Mỳ vằn thắn Phúc Minh,food,Chua Lang Street,Vietnamese food,10,TRUE,SIMULATED
+LOC003,CAMPUS_A,FTU Campus Chua Lang,Bánh canh ghẹ - Bún thái,food,Ngo 91 Chua Lang,Vietnamese food,10,TRUE,SIMULATED
+LOC004,CAMPUS_A,FTU Campus Chua Lang,Nem nướng Vân Linh CS1,food,Ngo 59 Chua Lang,Vietnamese food,8,TRUE,SIMULATED
+LOC005,CAMPUS_A,FTU Campus Chua Lang,Bánh tráng Nhím,food,Ngo 84 Chua Lang,Drinks and snacks,5,TRUE,SIMULATED
+LOC006,CAMPUS_A,FTU Campus Chua Lang,Kom To (cơm gà),food,Ngo 121 Chua Lang,Rice meals,12,TRUE,SIMULATED
+LOC007,CAMPUS_A,FTU Campus Chua Lang,Súp cua G.A,food,Ngo 91 Chua Lang,Vietnamese food,8,TRUE,SIMULATED
+LOC008,CAMPUS_A,FTU Campus Chua Lang,Bánh mì chảo Phúc Linh,food,Chua Lang Street,Vietnamese food,10,TRUE,SIMULATED
+LOC009,CAMPUS_A,FTU Campus Chua Lang,Tê Tê Chicken,food,Ngo 91 Chua Lang,Fast food,8,TRUE,SIMULATED
+LOC010,CAMPUS_A,FTU Campus Chua Lang,Hi-tôm bún hải sản,food,Chua Lang Street,Vietnamese food,10,TRUE,SIMULATED
+LOC011,CAMPUS_B,FTU Campus Duy Tan,Món cuốn - Nguyên bản vị cuốn trứ danh,food,Com Vong Street,Vietnamese food,10,TRUE,SIMULATED
+LOC012,CAMPUS_B,FTU Campus Duy Tan,Cơm thố Anh Nguyễn,food,Com Vong Street,Rice meals,12,TRUE,SIMULATED
+LOC013,CAMPUS_B,FTU Campus Duy Tan,Bún bò Huế An Cựu,food,Com Vong Street,Vietnamese food,10,TRUE,SIMULATED
+LOC014,CAMPUS_B,FTU Campus Duy Tan,Mỳ vằn thắn,food,Com Vong Street,Vietnamese food,10,TRUE,SIMULATED
+LOC015,CAMPUS_B,FTU Campus Duy Tan,Cơm tấm Cu Bin,food,Tran Quoc Vuong Street,Rice meals,12,TRUE,SIMULATED
+LOC016,CAMPUS_B,FTU Campus Duy Tan,Bún vịt quay Quảng Đông,food,Tran Quoc Vuong Street,Vietnamese food,10,TRUE,SIMULATED
+LOC017,CAMPUS_B,FTU Campus Duy Tan,Phở cuốn Hương Mai,food,Duy Tan Street,Vietnamese food,8,TRUE,SIMULATED
+LOC018,CAMPUS_B,FTU Campus Duy Tan,Tokyo Tan Tan Ramen,food,Duy Tan Street,Other,12,TRUE,SIMULATED
+LOC019,CAMPUS_B,FTU Campus Duy Tan,Bún cá chấm Hạnh Béo,food,Duy Tan Street,Vietnamese food,10,TRUE,SIMULATED
+LOC020,CAMPUS_B,FTU Campus Duy Tan,Bún riêu tóp mỡ,food,Dich Vong Hau Street,Vietnamese food,10,TRUE,SIMULATED
+LOC021,CAMPUS_A,FTU Campus Chua Lang,FTU Chua Lang Campus (91 Chua Lang),classroom,Chua Lang Street,,,TRUE,SIMULATED
+LOC022,CAMPUS_B,FTU Campus Duy Tan,TH Office Tower (5 Ngo 82 Duy Tan),classroom,Duy Tan Street,,,TRUE,SIMULATED
